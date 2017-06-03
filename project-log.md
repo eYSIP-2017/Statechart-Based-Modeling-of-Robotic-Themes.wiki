@@ -5,10 +5,18 @@
 * Read Introduction in from the paper.
 * Read clustering and refinement from paper.
 ## 30th may
-* Read orthogonality.
-* Understood statecharts models of some systems.
+* Started reading orthogonality.
+* Understood statechart models of some systems.
 ## 31st may
-* Read additional statechart features:
-     1. Condition and selection entrances
-     2. Delays and timeouts
-     3. Unclustering
+* Completed reading orthogonality.
+* Read Condition and selection entrances
+* Read Delays and timeouts
+* Understood statechart models of some systems.
+* Installed Yukindu
+## 1st june
+* Read actions in statecharts.
+* Read Unclustering.
+## 2nd june
+* Read few yukindu tutorials.
+* Understood statechart models of some systems.
+* Made simple statecharts in yukindu.

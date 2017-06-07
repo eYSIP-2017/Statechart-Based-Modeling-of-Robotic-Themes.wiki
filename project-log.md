@@ -11,15 +11,15 @@
 * Completed reading orthogonality.
 * Read Condition and selection entrances
 * Understood statechart models of some systems.
-* Installed Yukindu
+* Installed Yakindu
 ## 1st june
 * Read Delays and timeouts
 * Read Unclustering.
 * Read actions in statecharts.
 ## 2nd june
-* Read few yukindu tutorials.
+* Read few yakindu tutorials.
 * Understood statechart models of some systems.
-* Made simple statecharts in yukindu.
+* Made simple statecharts in yakindu.
 ## 3rd june
 * Read activities in statecharts
 ## 5th june

@@ -27,3 +27,4 @@
 ## 7th june
 * Modeled buzzer on/off statechart in yakindu
 * Generated c code of the above statechart
+* Started understanding the generated c code

@@ -20,3 +20,10 @@
 * Read few yukindu tutorials.
 * Understood statechart models of some systems.
 * Made simple statecharts in yukindu.
+## 3rd june
+* Read activities in statecharts
+## 5th june
+* Made first progress presentation
+## 7th june
+* Modeled buzzer on/off statechart in yakindu
+* Generated c code of the above statechart

@@ -28,3 +28,6 @@
 * Modeled buzzer on/off statechart in yakindu
 * Generated c code of the above statechart
 * Started understanding the generated c code
+## 8th june
+* Integrated the generated buzzer c code with firebird libraries and burned the generated code in firebired
+* Modeled White line follower on yakindu and programmed firebird from yakindu generated code.

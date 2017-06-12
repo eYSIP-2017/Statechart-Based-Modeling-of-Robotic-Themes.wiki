@@ -31,3 +31,13 @@
 ## 8th june
 * Integrated the generated buzzer c code with firebird libraries and burned the generated code in firebird
 * Modeled White line follower on yakindu and programmed firebird from yakindu generated code.
+## 9th june
+* Progress Presentation
+* Read some articles on statecharts.
+* Read some eYRC-2015 rulebooks.
+## 10th june
+* Read some eYRC+ -2015 rulebooks.
+* Seen some videos of previous year competitions.
+## 12th june
+* Theme decide- Puzzle solver robot.
+* Started modelling the theme.
